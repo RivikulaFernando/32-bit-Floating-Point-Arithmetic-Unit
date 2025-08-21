@@ -1,0 +1,22 @@
+# 32-bit Floating Point Arithmetic Unit
+
+This project implements a configurable **32-bit Floating Point Arithmetic Unit (FPU)** based on the **IEEE 754-2008 single precision standard**.
+
+## ✨ Features (Initial Scope)
+- Single Precision Floating Point:
+  - Addition / Subtraction
+  - Multiplication
+  - Division
+- IEEE 754-2008 compliance for:
+  - Normalized numbers
+  - Zero, Infinity, NaN handling
+  - Basic rounding modes (Round to Nearest, ties-to-even by default)
+
+## 🛠️ Goals
+- Provide a synthesizable RTL design (SystemVerilog).
+- Keep the architecture configurable (pipeline depth, optional FTZ/DAZ support).
+- Verification using directed and randomized testbenches.
+- Portable for FPGA or ASIC targets.
+
+## 📂 Repository Layout (planned)
+
